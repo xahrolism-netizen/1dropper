@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+dist/
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
+*.exe
+
+# Local env / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
